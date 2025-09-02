@@ -1,0 +1,47 @@
+/* Reset & Body */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Inter', sans-serif; background:#F5F5F5; color:#333; line-height:1.6;}
+
+/* Navbar */
+.navbar {display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background:#fff; position:sticky; top:0; z-index:100; box-shadow:0 2px 12px rgba(0,0,0,0.1);}
+.navbar .logo {font-size:1.5rem; font-weight:700; color:#FF7F50;}
+.nav-links {list-style:none; display:flex; gap:1.5rem;}
+.nav-links li a {color:#333; text-decoration:none; font-weight:500; transition:0.3s;}
+.nav-links li a:hover, .nav-links li a.active {color:#4CAF50; font-weight:600;}
+.hamburger {display:none; flex-direction:column; cursor:pointer; gap:5px;}
+.hamburger div {width:25px; height:3px; background:#333; border-radius:2px;}
+
+/* Hero */
+.hero {min-height:70vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:4rem 2rem; background:linear-gradient(135deg, #FFFAF0, #F0FFF0);}
+.hero h1 {font-size:2.8rem; color:#FF7F50; margin-bottom:1rem;}
+.hero p {font-size:1.2rem; color:#555; margin-bottom:2rem;}
+.hero button {padding:0.75rem 1.5rem; background:#4CAF50; color:#fff; border:none; border-radius:8px; cursor:pointer; transition:0.3s;}
+.hero button:hover {background:#45a049;}
+
+/* Topics Section */
+.topics-section {padding:3rem 2rem; max-width:1200px; margin:2rem auto; background:#fff; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.05);}
+.topics-section h2 {color:#FF7F50; margin-bottom:1rem; text-align:center;}
+#topic-search {width:100%; padding:0.5rem; margin-bottom:1rem; border-radius:5px; border:1px solid #ccc;}
+.topics-container {display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; max-height:300px; overflow-y:auto;}
+.topic {padding:0.5rem 1rem; background:#F0F0F0; border-radius:12px; cursor:pointer; transition:0.3s;}
+.topic:hover {background:#FF7F50; color:#fff; transform:scale(1.05);}
+.topic.selected {background:#4CAF50; color:#fff;}
+#save-topics {display:block; margin:1.5rem auto 0; padding:0.7rem 1.5rem; background:#FF7F50; color:#fff; border:none; border-radius:8px; cursor:pointer; transition:0.3s;}
+#save-topics:hover {background:#e66b3c;}
+
+/* BMI & Diet Form */
+.bmi-section {padding:3rem 2rem; max-width:600px; margin:2rem auto; background:#fff; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.05);}
+.bmi-section h2 {color:#FF7F50; margin-bottom:1rem; text-align:center;}
+.bmi-section form {display:flex; flex-direction:column; gap:1rem;}
+.bmi-section input, .bmi-section select, .bmi-section button {padding:0.7rem; border-radius:8px; border:1px solid #ccc; font-size:1rem;}
+.bmi-section button {background:#4CAF50; color:#fff; border:none; cursor:pointer; transition:0.3s;}
+.bmi-section button:hover {background:#45a049;}
+.result {margin-top:1.5rem; padding:1rem; background:#F0F0F0; border-radius:12px; color:#333;}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero h1 {font-size:2rem;}
+  .hero p {font-size:1rem;}
+  .nav-links {flex-direction:column; position:absolute; top:70px; right:-100%; width:200px; background:#fff; transition:0.3s; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+  .nav-links.show {right:0;}
+}
